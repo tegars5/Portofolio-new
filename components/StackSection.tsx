@@ -23,7 +23,7 @@ const TOOLS: Tool[] = [
     icon: IconChrome,
   },
   {
-    name: "RESTful & AI APIs (Gemini / OpenAI)",
+    name: "RESTful & AI APIs",
     description: "API Integration & State Management (Pinia)",
     icon: IconTerminal,
   },
@@ -47,7 +47,6 @@ const MARQUEE_SKILLS = [
   "Tailwind CSS",
   "Flutter",
   "Dart",
-  "Gemini API",
   "OpenAI API",
   "Pinia",
   "Laravel",

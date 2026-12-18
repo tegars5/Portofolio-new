@@ -14,7 +14,7 @@ const PROJECTS: Project[] = [
     title: "AI Chatbot Web Application",
     description:
       "A responsive conversational AI web interface featuring real-time streaming responses, typing indicators, conversation history management, markdown/code syntax rendering, and one-click copy functionality.",
-    tags: ["React", "TypeScript", "Tailwind CSS", "Gemini API"],
+    tags: ["React", "TypeScript", "Tailwind CSS", "AI API"],
     imageUrl: "/images/projects/ai-chatbot.jpg",
     link: "https://github.com/tegars5",
   },
@@ -23,7 +23,7 @@ const PROJECTS: Project[] = [
     title: "AI Expense Tracker (Smart Budget Input)",
     description:
       "A smart personal finance tracker that parses natural language expense notes into structured categories, amounts, and dates using AI API integration, complete with interactive charts, category filters, and summary cards.",
-    tags: ["React", "Vue 3", "TypeScript", "Tailwind CSS", "Gemini API"],
+    tags: ["React", "Vue 3", "TypeScript", "Tailwind CSS", "AI API"],
     imageUrl: "/images/projects/ai-expense-tracker.jpg",
     link: "https://github.com/tegars5",
   },
@@ -32,7 +32,7 @@ const PROJECTS: Project[] = [
     title: "AI Caption & Content Generator for SMEs & Creators",
     description:
       "A web-based marketing assistant tailored for small businesses (UMKM) and content creators to generate platform-specific hooks, captions, and hashtags for TikTok, Instagram, and Shopee with customizable tones and saved drafts.",
-    tags: ["React", "TypeScript", "Tailwind CSS", "Gemini API"],
+    tags: ["React", "TypeScript", "Tailwind CSS", "AI API"],
     imageUrl: "/images/projects/ai-caption-generator.jpg",
     link: "https://github.com/tegars5",
   },
@@ -92,7 +92,7 @@ const PROJECTS: Project[] = [
 const getProjectCategories = (project: Project): ProjectFilter[] => {
   const tagsLower = project.tags.map((t) => t.toLowerCase());
   const cats: ProjectFilter[] = ["All"];
-  if (tagsLower.some((t) => t.includes("gemini") || t.includes("ai"))) {
+  if (tagsLower.some((t) => t.includes("ai"))) {
     cats.push("AI Apps");
   }
   if (tagsLower.some((t) => t.includes("flutter") || t.includes("mobile"))) {

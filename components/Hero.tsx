@@ -163,16 +163,8 @@ export const Hero: React.FC = () => {
               </div>
 
               <div
-                className="hidden sm:flex items-center gap-2 absolute -right-6 top-1/3 z-30 px-3 py-1.5 rounded-full glass-panel shadow-lg shadow-black/40 border border-purple-400/30 text-xs font-medium text-text-main animate-float-badge"
-                style={{ animationDelay: "1.4s" }}
-              >
-                <span className="h-2 w-2 rounded-full bg-purple-400 shadow-[0_0_8px_#c084fc]" />
-                Gemini AI
-              </div>
-
-              <div
-                className="hidden sm:flex items-center gap-2 absolute -left-4 bottom-10 z-30 px-3 py-1.5 rounded-full glass-panel shadow-lg shadow-black/40 border border-emerald-400/30 text-xs font-medium text-text-main animate-float-badge"
-                style={{ animationDelay: "2.4s" }}
+                className="hidden sm:flex items-center gap-2 absolute -right-4 bottom-10 z-30 px-3 py-1.5 rounded-full glass-panel shadow-lg shadow-black/40 border border-emerald-400/30 text-xs font-medium text-text-main animate-float-badge"
+                style={{ animationDelay: "1.6s" }}
               >
                 <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
                 Flutter Mobile
