@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { NavItem } from "../types";
 import { IconMenu, IconClose } from "./Icons";
+import { ScrollProgress } from "./MotionPrimitives";
 
 const NAV_ITEMS: NavItem[] = [
   { label: "Work", id: "work" },
@@ -46,7 +47,9 @@ export const Header: React.FC = () => {
   };
 
   return (
-    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled || isMobileMenuOpen ? "bg-background/80 backdrop-blur-md border-b border-border" : "bg-transparent border-transparent"}`}>
+    <>
+      <ScrollProgress />
+      <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled || isMobileMenuOpen ? "bg-background/80 backdrop-blur-md border-b border-border" : "bg-transparent border-transparent"}`}>
       <div className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
         <div className="font-bold text-lg tracking-tight text-text-main cursor-pointer hover:text-white transition-colors relative z-50" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
           tegars
@@ -92,5 +95,6 @@ export const Header: React.FC = () => {
         </div>
       </div>
     </header>
+    </>
   );
 };
