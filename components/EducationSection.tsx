@@ -1,15 +1,43 @@
 import React from "react";
-import { Education } from "../types";
+import { Education, Certification } from "../types";
 import { IconEducation } from "./Icons";
 
 const EDUCATION_DATA: Education[] = [
   {
     id: "1",
-    degree: "Software Engineering",
-    institution: "Institut Teknologi dan Bisnis Bina Sarana Global",
-    period: "2022 - present",
+    degree: "Bachelor's Degree in Software Engineering (Graduated)",
+    institution: "Global Institute Technology and Business",
+    period: "2022 – 2026",
+    gpa: "GPA: 3.76 / 4.00",
     description:
-      "Currently pursuing a degree with a strong focus on modern software development methodologies, full-stack programming (Vue.js, Laravel), and cross-platform mobile application development (Flutter). Actively participating in project-based learning and practical coding assignments.",
+      "Graduated with a strong focus on modern software engineering, frontend web development (Vue.js, React, TypeScript), and cross-platform mobile application development (Flutter). Completed undergraduate thesis building a real-time ordering and delivery tracking mobile application.",
+  },
+];
+
+const CERTIFICATIONS: Certification[] = [
+  {
+    id: "cert-1",
+    title: "Full-Stack Laravel 11, React, TypeScript: Website Rent",
+    issuer: "BuildWithAngga",
+    date: "Nov 2025",
+  },
+  {
+    id: "cert-2",
+    title: "Full-Stack Flutter Developer: Build Hotels App",
+    issuer: "BuildWithAngga",
+    date: "Nov 2025",
+  },
+  {
+    id: "cert-3",
+    title: "Dart & Flutter Development Bootcamp: Find House App",
+    issuer: "BuildWithAngga",
+    date: "Oct 2024",
+  },
+  {
+    id: "cert-4",
+    title: "Learn JavaScript for Beginners",
+    issuer: "Udemy YouAccel Training",
+    date: "Aug 2023",
   },
 ];
 
@@ -21,7 +49,7 @@ export const EducationSection: React.FC = () => {
           <div className="p-2 bg-primary/10 rounded-lg text-primary">
             <IconEducation />
           </div>
-          <h2 className="text-2xl font-semibold text-text-main">Education</h2>
+          <h2 className="text-2xl font-semibold text-text-main">Education & Certifications</h2>
         </div>
 
         <div className="space-y-4">
@@ -32,11 +60,36 @@ export const EducationSection: React.FC = () => {
                 <span className="text-sm font-mono text-text-muted mt-1 md:mt-0">{edu.period}</span>
               </div>
 
-              <div className="text-base text-primary/90 mb-3 font-medium">{edu.institution}</div>
+              <div className="flex flex-wrap items-center gap-3 mb-3">
+                <span className="text-base text-primary/90 font-medium">{edu.institution}</span>
+                {edu.gpa && (
+                  <span className="px-2 py-0.5 text-xs font-mono text-text-main bg-primary/10 border border-primary/20 rounded">
+                    {edu.gpa}
+                  </span>
+                )}
+              </div>
 
               {edu.description && <p className="text-sm text-text-muted leading-relaxed max-w-2xl">{edu.description}</p>}
             </div>
           ))}
+        </div>
+
+        <div className="mt-10">
+          <h3 className="text-sm font-medium uppercase tracking-wider text-text-muted mb-4">Certifications & Bootcamps</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {CERTIFICATIONS.map((cert) => (
+              <div
+                key={cert.id}
+                className="p-4 rounded-xl border border-border/40 bg-surface/10 hover:border-border hover:bg-surface/30 transition-all duration-300 flex flex-col justify-between gap-2"
+              >
+                <div className="text-sm font-medium text-text-main">{cert.title}</div>
+                <div className="flex items-center justify-between text-xs text-text-muted">
+                  <span>{cert.issuer}</span>
+                  <span className="font-mono">{cert.date}</span>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

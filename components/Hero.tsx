@@ -27,8 +27,8 @@ export const Hero: React.FC = () => {
             </h1>
 
             <p className="text-lg text-text-muted leading-relaxed mb-8 max-w-lg mx-auto md:mx-0">
-              I am Tegar, a dedicated Fullstack Engineer who builds scalable solutions using Laravel and develops high-quality mobile and web user interfaces (UI) with Flutter and Vue.js. I transform complex requirements into functional and
-              clean code.
+              I am Tegar Saputra, a Frontend Developer and Software Engineering graduate specializing in responsive, user-centric web and mobile applications using Vue.js, React, TypeScript, Tailwind CSS, Flutter, and AI-powered feature
+              integrations.
             </p>
 
             <div className="flex flex-wrap gap-4 justify-center md:justify-start">

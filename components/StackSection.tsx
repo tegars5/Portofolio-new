@@ -7,34 +7,34 @@ import { Tool } from "../types";
 
 const TOOLS: Tool[] = [
   {
-    name: "Laravel & CodeIgniter",
-    description: "Backend Web Frameworks (PHP, JavaScript)",
-    icon: IconBriefcase,
-  },
-  {
-    name: "Flutter & Vue.js",
-    description: "Mobile & Web Application Frameworks",
+    name: "Vue.js, React & TypeScript",
+    description: "Modern Frontend Web Development (JS, HTML5, CSS3)",
     icon: IconCode,
   },
   {
     name: "Tailwind CSS & Bootstrap",
-    description: "Utility-First and Component Styling Frameworks",
+    description: "Responsive UI & Component Styling Frameworks",
     icon: IconFigma,
   },
   {
-    name: "MySQL & PostgreSQL",
-    description: "Relational Database Management",
+    name: "Flutter, Dart & Figma",
+    description: "Cross-Platform Mobile UI Implementation",
+    icon: IconChrome,
+  },
+  {
+    name: "RESTful & AI APIs (Gemini / OpenAI)",
+    description: "API Integration & State Management (Pinia)",
+    icon: IconTerminal,
+  },
+  {
+    name: "Laravel, MySQL, PostgreSQL & Supabase",
+    description: "Backend Basics & Database (CodeIgniter, Firebase)",
     icon: IconDatabase,
   },
   {
-    name: "Git, GitHub & Bitbucket",
-    description: "Version Control and Code Collaboration",
+    name: "Git, GitHub & Deployment",
+    description: "Version Control, Server Deployment & Monitoring",
     icon: IconGit,
-  },
-  {
-    name: "JavaScript, TypeScript, PHP",
-    description: "Core Programming Languages (HTML/CSS included)",
-    icon: IconTerminal,
   },
 ];
 

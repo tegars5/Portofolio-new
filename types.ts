@@ -1,3 +1,5 @@
+import type React from 'react';
+
 export interface Project {
   id: string;
   title: string;
@@ -5,6 +7,7 @@ export interface Project {
   tags: string[];
   imageUrl: string;
   link?: string;
+  status?: string;
 }
 
 export interface Experience {
@@ -14,6 +17,7 @@ export interface Experience {
   period: string;
   description: string;
   technologies?: string[];
+  category?: string;
 }
 
 export interface Education {
@@ -21,7 +25,15 @@ export interface Education {
   degree: string;
   institution: string;
   period: string;
+  gpa?: string;
   description?: string;
+}
+
+export interface Certification {
+  id: string;
+  title: string;
+  issuer: string;
+  date: string;
 }
 
 export interface Tool {

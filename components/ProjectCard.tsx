@@ -7,9 +7,13 @@ interface ProjectCardProps {
 }
 
 export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
+  const isExternal = project.link?.startsWith('http');
+
   return (
     <a 
-      href={project.link || '#'} 
+      href={project.link || '#'}
+      target={isExternal ? '_blank' : undefined}
+      rel={isExternal ? 'noopener noreferrer' : undefined}
       className="group relative flex flex-col h-full bg-surface border border-border rounded-lg overflow-hidden transition-all duration-300 hover:border-text-muted/50 hover:shadow-lg hover:shadow-primary/5 hover:-translate-y-1"
     >
       {/* Image Container with Overlay */}
@@ -21,6 +25,17 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
           loading="lazy"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-300"></div>
+        {project.status && (
+          <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium bg-background/80 backdrop-blur-md border border-white/10 text-text-main">
+            {project.status === 'In Progress' && (
+              <span className="relative flex h-1.5 w-1.5">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-primary"></span>
+              </span>
+            )}
+            {project.status}
+          </div>
+        )}
       </div>
 
       {/* Content */}
